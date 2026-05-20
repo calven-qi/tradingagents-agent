@@ -1,0 +1,12 @@
+{
+  "name": "a-stock-analyst",
+  "version": "1.0.0",
+  "description": "A股7分析师深度投研框架 — 市场/情绪/新闻/基本面/政策/游资/解禁 → Bull/Bear辩论 → 三方风控 → Portfolio Manager最终决策",
+  "author": {
+    "name": "calven-qi"
+  },
+  "homepage": "https://github.com/calven-qi/tradingagents-agent",
+  "requirements": {
+    "python": ">=3.10"
+  }
+}

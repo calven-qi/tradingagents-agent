@@ -1,0 +1,21 @@
+{
+  "name": "calven-tradingagents",
+  "owner": {
+    "name": "calven-qi"
+  },
+  "metadata": {
+    "description": "A股多Agent深度投研分析 — 7分析师+Bull/Bear辩论+三方风控，基于TradingAgents-Astock特化",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "a-stock-analyst",
+      "description": "A股7分析师深度投研：市场/情绪/新闻/基本面/政策/游资/解禁 → 多空辩论 → 风控评估 → 交易决策",
+      "version": "1.0.0",
+      "author": {
+        "name": "calven-qi"
+      },
+      "source": "./plugins/a-stock-analyst"
+    }
+  ]
+}

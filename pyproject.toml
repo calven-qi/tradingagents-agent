@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradingagents-agent"
+version = "1.0.0"
+description = "A股多Agent深度投研框架 — 7分析师+Bull/Bear辩论+三方风控，基于TradingAgents-Astock"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "calven-qi"},
+]
+
+dependencies = [
+    "langchain-core>=0.3.81",
+    "langchain-anthropic>=0.3.15",
+    "langchain-openai>=0.3.23",
+    "langgraph>=0.4.8",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+    "pandas>=2.3.0",
+    "requests>=2.32.4",
+    "pytz>=2025.2",
+    "python-dotenv>=1.1.0",
+    "mootdx>=0.10.0",
+    "rich>=14.0.0",
+    "typer>=0.21.0",
+    "stockstats>=0.6.5",
+    "yfinance>=0.2.63",
+    "tqdm>=4.67.1",
+    "typing-extensions>=4.14.0",
+    "parsel>=1.10.0",
+    "streamlit>=1.45.0",
+    "fpdf2>=2.8.0",
+    "setuptools>=80.9.0",
+]
+
+[project.optional-dependencies]
+google = ["langchain-google-genai>=4.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/calven-qi/tradingagents-agent"
+Repository = "https://github.com/calven-qi/tradingagents-agent"
+Issues = "https://github.com/calven-qi/tradingagents-agent/issues"
+
+[tool.setuptools.packages.find]
+include = ["tradingagents*", "plugins*", "cli*", "web*"]
+
+[project.scripts]
+tradingagents = "cli.main:app"
+tradingagents-web = "web.launch:main"
